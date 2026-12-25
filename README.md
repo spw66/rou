@@ -1,5 +1,5 @@
 肉视频｜Rou Video Official Links & Latest Address
-📅 Updated: 2026-12-23
+📅 Updated: 2026-12-25
 
 🔥 肉视频官方最新地址 & 导航页 | Rou Video Official Access Page
 
@@ -9,7 +9,7 @@ This GitHub page is maintained to publish the latest working links, official app
 👉 建议收藏 / Bookmark this page to avoid losing access
 
 🌐 最新访问入口 | Latest Website Access ✅ 免翻墙入口 | No VPN Required
-https://rousp10.com
+https://rousp13.com
 
 🌍 永久中转 | Permanent Backup Website
 https://rousp01.com
